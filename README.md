@@ -20,6 +20,7 @@ Execute the C Program for the desired output.
 # PROGRAM:
 
 ## 1.To Write a C program that illustrates files copying 
+```
 #include <unistd.h>
 #include <sys/stat.h>
 #include <fcntl.h>
@@ -70,12 +71,13 @@ int main(int argc, char *argv[]) {
     return EXIT_SUCCESS;
 }
 
-
+```
 
 
 
 
 ## 2.To Write a C program that illustrates files locking
+```
 #include <fcntl.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -140,7 +142,7 @@ int main(int argc, char *argv[]) {
     close(fd);
     return 0;
 }
-
+```
 
 
 ## OUTPUT
